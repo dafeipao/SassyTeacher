@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+server/pigai.db
+server/uploads/*
+!server/uploads/.gitkeep
+server/condaenv.*.requirements.txt
+.DS_Store
